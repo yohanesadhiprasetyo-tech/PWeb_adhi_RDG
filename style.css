@@ -1,0 +1,62 @@
+/* Styling Background Dasar */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Membatasi lebar kontainer agar terlihat seperti CV/Portofolio yang rapi */
+.custom-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 6. Aturan NPM Ganjil = Background Header & Footer Biru */
+.header-footer-bg {
+    background-color: hsl(27, 98%, 52%) !important; /* Biru bawaan Bootstrap */
+}
+
+/* Membuat Foto Profil Bulat Sempurna */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Mengatur sudut membulat pada Card (Kartu) */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    border-bottom: 2px solid #f1f3f5;
+}
+
+/* Efek Hover untuk List Kontak Sosial Media */
+.list-group-item {
+    transition: background-color 0.3s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+}
+
+.list-group-item a:hover {
+    color: hsl(36, 98%, 52%) !important;
+    text-decoration: underline !important;
+}
+
+/* Efek Animasi Membesar saat Ikon Programming disorot Mouse */
+.fa-brands {
+    transition: transform 0.3s ease;
+}
+
+.fa-brands:hover {
+    transform: scale(1.2);
+}
+
+/* Memastikan teks paragraf dirapikan rata kiri-kanan */
+.text-justify {
+    text-align: justify;
+}
